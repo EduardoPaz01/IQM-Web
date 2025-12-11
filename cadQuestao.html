@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Questions</title>
+</head>
+
+<style>
+form {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #4CAF50;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+</style>
+<body>
+
+<h2>Question Registration</h2>
+
+<form action="cadQuestion" method = "post">
+  <label for="iQuestion">Question</label>
+  <input type="text" id="iQuestion" name="nQuestion" placeholder="Question statement..">
+
+  <label for="lAsnwer">Answer</label>
+  <input type="text" id="lAsnwer" name="nAsnwer" placeholder="Question answer..">
+  
+  <label for="lTip">Tip</label>
+  <input type="text" id="lTip" name="nTip" placeholder="Question tip..">
+  
+  <label for="lTopic">Topic</label>
+  <input type="text" id="lTopic" name="nTopic" placeholder="Question topic..">
+
+  <label for="iSubject">Subject</label>
+  <select id="iSubject" name="nSubject">
+    <option value="1">Cálculo I</option>
+    <option value="2">Cálculo II</option>
+    <option value="3">Cálculo III</option>
+  </select>
+  
+  <input type="submit" value="Save">
+</form>
+
+</body>
+</html>
